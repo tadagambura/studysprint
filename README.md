@@ -62,7 +62,7 @@ Built on **The Progression Loop**, the portfolio's shared retention framework
 
 **Playful.** Celebrations, confetti, cute characters, satisfying sounds and mild comic reactions. Nothing tragic.
 
-- Sprint complete: the stickman bursts through a paper wall
+- Sprint complete: Kaos bursts through a paper wall
 - Break time: he flops onto a beanbag
 - Weak topic improved: the brain lifts a dumbbell
 - Exam day: he suits up like a superhero
